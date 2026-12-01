@@ -251,7 +251,7 @@
         <p>I'm always glad to connect with people who enjoy technology, creative problem-solving, and sharing ideas.</p>
         <div class="actions" style="justify-content:center">
           <!-- Replace the email address below with your preferred public contact address. -->
-          <a class="btn primary" href="mailto:your.email@example.com">Email me</a>
+          <a class="btn primary" href="mailto:tristanhibb@gmail.com">Email me</a>
           <!-- Replace # with your LinkedIn and GitHub profile URLs. -->
           <a class="btn" href="https://www.linkedin.com/in/tristan-hibbard-50a105390/" aria-label="LinkedIn profile — add your link">LinkedIn</a>
           <a class="btn" href="https://github.com/Sparkky123" aria-label="GitHub profile — add your link">GitHub</a>
